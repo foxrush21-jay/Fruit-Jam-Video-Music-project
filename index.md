@@ -19,7 +19,7 @@ My first milestone was when i had a rough version of the switch to change to ima
 ![Relevant Name](https://cdn-learn.adafruit.com/assets/assets/000/140/069/large1024/circuitpython_fruitJamVideoMusic_bb.png?1759256732)
 
 # Final Milestone
-My final milestone, Due to me liking music i got help with an idea from Tyreke and he provide me a Disco sprite as well as a Equalizer and with me implementing this into the code for the board it's allow to show the Disco balls on the monitor as the same way it displays the Party_Parrots sprite the video showcases the add on modification.  
+My final milestone, I put two of my own BMP images into the code and for the BMP thanks to an idea from Tyreke he provide me a Disco sprite as well as a Equalizer sprite and with me implementing this into the code on the board it's allows it to show the Disco balls & Equalizer on the monitor as the same way it displays the Party_Parrots sprite the  video below showcases the added modification.  
 
 # Finish modifications video   
 
