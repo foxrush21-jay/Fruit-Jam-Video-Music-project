@@ -1,5 +1,5 @@
 # Fruit jam-video music project 
-this project is a simple board with a very complex amount of code that is being used to display an image or shapes based of the set preset that you have selected by pressing a button, also it will change its color as well. Overall play music into the microphone on the box and it will have whatever displayed on the monitor reacted to the music you are playing. 
+This project is a simple board with a very complex amount of code that is being used to display an image or shapes based of the set preset that you have selected by pressing a button, also it will change its color as well. Overall play music into the microphone on the box and it will have whatever displayed on the monitor reacted to the music you are playing. 
 
 | **Engineer** | **School** | **Area of Interest** | **Grade** |
 |:--:|:--:|:--:|:--:|
@@ -19,7 +19,7 @@ My first milestone was when i had a rough version of the switch to change to ima
 ![Relevant Name](https://cdn-learn.adafruit.com/assets/assets/000/140/069/large1024/circuitpython_fruitJamVideoMusic_bb.png?1759256732)
 
 # Final Milestone
-My final milestone, Due to me liking any form of a music i got help from Tyreke and he provide me a Disco sprite as well as a .... and with me implementing this into the code for the board it's allow to show the Disco balls on the monitor as the same way it displays the Party_Parrots sprite the video showcases the add on modification.  
+My final milestone, Due to me liking music i got help with an idea from Tyreke and he provide me a Disco sprite as well as a .... and with me implementing this into the code for the board it's allow to show the Disco balls on the monitor as the same way it displays the Party_Parrots sprite the video showcases the add on modification.  
 
 # Finish modifications video   
 
