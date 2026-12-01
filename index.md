@@ -1,5 +1,5 @@
 # Fruit jam-video music project 
-This project is a simple board with a very complex amount of code that is being used to display an image or shapes based of the set preset that you have selected by pressing a button, also it will change its color as well. Overall play music into the microphone on the box and it will have whatever displayed on the monitor reacted to the music you are playing. 
+This project is a simple board with a very complex amount of code that is being used to display an BMP image or shapes based of the set preset that you have selected by pressing a button, also it will change its color as well. Overall play music into the microphone on the box and it will have whatever displayed on the monitor reacted to the music you are playing. credit to Ada fruit for the board and the code https://learn.adafruit.com/fruit-jam-video-music?embeds=allow
 
 | **Engineer** | **School** | **Area of Interest** | **Grade** |
 |:--:|:--:|:--:|:--:|
