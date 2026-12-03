@@ -6,7 +6,7 @@ The time I spent at Engineering up i worked on a Ada fruit jam board that came w
 | Jeremy B-R | East High School | Mechanical Engineering | Senior 
  
 # Project image 
-[![My project](https://live.staticflickr.com/65535/55672200343_d8113cdbc1_q.jpg").
+[![My project](https://live.staticflickr.com/65535/55672200343_d8113cdbc1_z.jpg).
 
 # First Milestone
 My first milestone was when i had a rough version of the switch to change to image, and another milestone was when i had the microphone respond to whatever audio was played. 
