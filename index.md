@@ -1,5 +1,5 @@
 # Fruit jam-video music project 
-The time I spent at Engineering up i worked on a Ada fruit jam board that came with a fun and complex code that works with allowing a BMP sprite to first appear on the monitor and respond to music that you may play into the mic. Overall this project was very fun, very frustrating, and dreadful at times but in the end I'm glad i got over the tough moments and finished the board while also adding my own modifications to it. On that note i would like to give credit to Ada fruit for the board and mainly credit to Liz Clark for the code which without this, I would've never have known what project i would've picked to complete. 
+The time i spent at Engineering up i worked on a Ada fruit jam board that came with a fun and complex code that works with allowing a BMP sprite to first appear on the monitor and respond to music that you may play into the mic. Overall this project was very fun, very frustrating, and dreadful at times but in the end I'm glad i got over the tough moments and finished the board while also adding my own modifications to it. On that note i would like to give credit to Ada fruit for the board and mainly credit to Liz Clark for the code which without this, i would've never have known what project i would've picked to complete. 
 
 {Liz clarks code } https://learn.adafruit.com/fruit-jam-video-music?embeds=allow
 
