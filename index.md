@@ -21,6 +21,9 @@ My first milestone was when i had a rough version of the switch to change to ima
 # Final Milestone
 My final milestone, I put two of my own BMP images into the code and for the BMP thanks to an idea from Tyreke he provide me a Disco sprite as well as a Equalizer sprite and with me implementing this into the code on the board it's allows it to show the Disco balls & Equalizer on the monitor as the same way it displays the Party_Parrots sprite the  video below showcases the added modification.  
 
+# Final code 
+The new and modified code which can be found in the Page named "Code" has the updated code that allows there to be 2 new BMP images on the board besides just the original BMP. 
+
 # Finish modifications video   
 [![Jeremy's final video!](https://thumbs.video-to-markdown.com/53935ef8.jpg)](https://youtu.be/MM7DivWo0RU)
 
